@@ -2,7 +2,7 @@
 
 **Peer-reviewed articles**
 
-* Faudot, A. (2027) "The National-Socialist New Order and the conception of the Proposals for the International Clearing Union", *History of Political Economy* (forthcoming)
+* Faudot, A. (2027) "The National-Socialist New Order and the conception of the Proposals for the International Clearing Union", [*History of Political Economy*](https://read.dukeupress.edu/hope/article/doi/10.1215/00182702-12912997/415057/The-National-Socialist-New-Order-and-the), Vol. 59, n° 2, p. 239-271. 
 * Faudot, A. (2025) "Paul Einzig’s Contribution to the Economics of International Clearing", [*History of Economic Ideas*](https://www.libraweb.net/articoli.php?chiave=202506101&rivista=61), Vol. 33, n° 1, p. 89-112
 📄 [PDF](/pdfs/article2.pdf)
 * Faudot, A. \& Nenovsky, N. (2024) "Edgard Milhaud and the Case for Establishing an International Clearing Union in the 1930s. A Forgotten Forerunner of Keynes?", [*Journal of the History of Economic Thought*](https://www.cambridge.org/core/journals/journal-of-the-history-of-economic-thought/issue/AF1B3021C20014A70A4EFC08A08B59A4), Vol. 46, n° 3, p. 399-420
